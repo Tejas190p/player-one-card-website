@@ -1,0 +1,23 @@
+PLAYER ONE — custom gaming card website
+
+OPENING THE SITE
+Open index.html in a browser. Keep the assets folder, styles.css and script.js beside it.
+
+WHATSAPP
+Order buttons open WhatsApp chat with +91 93599 64003 and a prefilled message. The customer confirms player details, artwork, delivery cost and payment with you in chat.
+
+SALES OFFER POPUP
+A neon-styled offer popup appears after 5 seconds on each page opening. The genuine first-card offer is ₹249 instead of the regular ₹499, plus delivery. One five-minute timer starts on the first page visit in that browser, continues across reloads and return visits, and changes displayed prices to ₹499 at expiry. It does not restart for customers. To preview a fresh timer from the local file, open index.html?previewOffer=1. This preview reset works only on the local file and is disabled on a hosted website. To claim ₹249, the customer must send the WhatsApp enquiry before the timer reaches zero; honour that enquiry at ₹249 while completing the order.
+
+PRICING AND TIMING SHOWN
+First card: ₹249 during the five-minute offer; regular price: ₹499 after it ends. Delivery is charged separately. Estimated delivery is 7–9 days after artwork approval.
+
+PRIVACY AND SECURITY
+This is a static website. It has no order form, customer database, account login, payment collection, analytics or tracking scripts. Customer details are exchanged directly in WhatsApp and are not submitted to this website. The countdown uses browser local storage, not a server, so visitors can reset it by clearing site data or using another device; verify first-order eligibility and WhatsApp message time manually. No website can be guaranteed impossible to hack; use a reputable HTTPS hosting provider, protect the hosting account with a unique password and two-factor authentication, and do not upload passwords or private customer information to this folder.
+
+BEFORE PUBLIC LAUNCH
+PLAYER ONE is a placeholder brand name. Replace it if you already have a business name. Confirm the displayed price, shipping estimates and order policy before publishing. The site describes the card as an independent fan-made product, not an official or endorsed game product.
+
+
+
+

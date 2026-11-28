@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11120f">
+  <meta name="description" content="Turn your Free Fire player identity into a custom PVC keepsake card. Personalised to your profile. First-card offer ₹249, regular price ₹499, plus delivery across India.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>PLAYER ONE — Your game. Your card.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="status-dot"></span><span data-offer-active>FIRST CARD DROP · <del>₹499</del> → ₹249 · ENDS IN <b class="announcement-clock" id="offer-countdown-top">05:00</b></span><span data-offer-ended hidden>FIRST-CARD OFFER ENDED · REGULAR PRICE ₹499</span><span class="announcement-divider">·</span> SHIPPING ACROSS INDIA</div>
+  <div class="offer-overlay" id="offer-modal" role="dialog" aria-modal="true" aria-labelledby="offer-title" aria-describedby="offer-description" hidden>
+    <section class="offer-dialog">
+      <button class="offer-close" type="button" aria-label="Close offer">×</button>
+      <div class="offer-photo"><img src="assets/card-front.jpeg" alt="Example of a custom player card"><span>MADE FOR YOUR PLAYER ID</span></div>
+      <div class="offer-copy">
+        <span class="offer-kicker"><i></i> FIRST-CARD DROP · 01 PER PLAYER</span>
+        <h2 id="offer-title">Your game.<br><em>Your card.</em></h2>
+        <p id="offer-description">Turn your player profile into a custom PVC keepsake, made with your details and approved by you before printing.</p>
+        <div class="offer-price"><span>CUSTOM PLAYER CARD</span><span class="offer-savings" data-offer-active>SAVE ₹250</span><strong><del data-offer-active>₹499</del><b data-offer-active>₹249</b><b data-offer-ended hidden>₹499</b><small>+ delivery</small></strong></div>
+        <div class="offer-timer-row" data-offer-active><div class="offer-timer-ring"><span id="offer-countdown-modal">05:00</span></div><span>FIRST-ORDER PRICE<br><b>ENDS WHEN THE CLOCK HITS ZERO</b></span></div>
+        <p class="offer-expired-note" data-offer-ended hidden>The first-card offer has ended. The regular card price is ₹499 + delivery.</p>
+        <p class="offer-delivery">Delivery charge confirmed for your pincode. Usually arrives in 7–9 days after artwork approval.</p>
+        <p class="offer-terms" data-offer-active>The timer starts on your first visit in this browser. Send your order message on WhatsApp before it reaches zero to lock in ₹249; we’ll honour that enquiry while you finalize your card. One first-card offer per customer.</p>
+        <a class="button button-primary offer-cta" id="offer-order-link" href="https://wa.me/919359964003?text=Hi%21%20I%20want%20to%20claim%20the%20first-card%20offer%20of%20%E2%82%B9249.%20Please%20confirm%20delivery%20for%20my%20pincode." target="_blank" rel="noopener noreferrer">Claim ₹249 on WhatsApp <span>↗</span></a>
+        <button class="offer-later" type="button">I’ll take a look first</button>
+      </div>
+    </section>
+  </div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Player One home"><span class="mark">P<span>1</span></span><span>PLAYER<span class="wordmark-light"> ONE</span></span></a>
+    <nav aria-label="Main navigation"><a href="#the-card">The card</a><a href="#how-it-works">How it works</a><a href="#faq">FAQ</a></nav>
+    <a class="header-cta" href="#order"><span data-offer-active>FIRST CARD ₹249 · <b id="offer-countdown-header">05:00</b></span><span data-offer-ended hidden>ORDER ₹499</span><span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR PROFILE, OFF THE SCREEN</div>
+        <h1>Your game.<br><em>Your card.</em></h1>
+        <p class="hero-intro">A custom PVC keepsake built around your player identity. Your name, your stats, your style—made physical.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#order">Make your card <span>↗</span></a><a class="text-link" href="#the-card">See what you get <span>↓</span></a></div>
+        <div class="hero-note"><span class="tiny-star">✳</span><span>First card <b data-offer-active>₹499 → ₹249</b><b data-offer-ended hidden>₹499</b> + delivery <b>·</b> Ships across India</span></div>
+      </div>
+      <div class="hero-art" aria-label="Front and back of a personalised gaming card">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-caption"><span>PLAYER PROFILE</span><span>01 / 02</span></div>
+        <div class="card-stack"><div class="sample-card sample-back"><img src="assets/card-back.jpeg" alt="Back of the custom gaming card with player name and UID"></div><div class="sample-card sample-front"><img src="assets/card-front.jpeg" alt="Front of the custom gaming card, showing a player profile and game character"></div></div>
+        <div class="art-stamp"><span>YOUR<br>PLAYER<br>IDENTITY</span><b>✳</b></div>
+        <div class="art-foot"><span>DESIGNED AROUND YOU</span><span>INDIA · MADE TO ORDER</span></div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="ticker" aria-label="Product features"><div>YOUR PLAYER NAME <i>✳</i> YOUR UID <i>✳</i> YOUR PROFILE <i>✳</i> YOUR STORY <i>✳</i> YOUR PLAYER NAME <i>✳</i> YOUR UID <i>✳</i> YOUR PROFILE <i>✳</i> YOUR STORY <i>✳</i></div></section>
+
+    <section class="product-section section-pad" id="the-card">
+      <div class="section-label"><span>01 — THE OBJECT</span><span>NOT JUST ANOTHER PROFILE</span></div>
+      <div class="product-grid">
+        <div class="product-gallery"><div class="gallery-main"><img src="assets/card-front.jpeg" alt="Custom gaming card front, printed with a player profile"><span class="image-tag">FRONT / PLAYER PROFILE</span><span class="image-counter">01 — 02</span></div><div class="gallery-back"><img src="assets/card-back.jpeg" alt="Custom gaming card reverse with player name and UID"><span>BACK / YOUR DETAILS</span></div></div>
+        <div class="product-copy"><p class="eyebrow">MADE FOR YOUR SETUP</p><h2>A little piece<br>of your <em>legend.</em></h2><p class="body-copy">Your in-game identity deserves a place in the real world. We turn your player details into a personalised PVC card you can keep, gift, or show off.</p>
+          <ul class="feature-list"><li><span class="feature-number">01</span><span><b>Your details</b><small>Player name, UID and the profile details you choose</small></span><span class="feature-check">↗</span></li><li><span class="feature-number">02</span><span><b>Custom artwork</b><small>We confirm the design with you before printing</small></span><span class="feature-check">↗</span></li><li><span class="feature-number">03</span><span><b>PVC card</b><small>A physical keepsake, made to order</small></span><span class="feature-check">↗</span></li></ul>
+          <div class="price-block"><div><span class="price-label"><span data-offer-active>FIRST-CARD OFFER</span><span data-offer-ended hidden>REGULAR PRICE</span></span><div class="price"><span data-offer-active><del>₹499</del> ₹249 <small>+ delivery</small></span><span data-offer-ended hidden>₹499 <small>+ delivery</small></span></div></div><a class="button button-dark" href="#order">Start yours <span>↗</span></a></div>
+          <p class="fine-print">Delivery charge is calculated separately and confirmed before you place your order.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section section-pad" id="how-it-works"><div class="section-label"><span>02 — THE PROCESS</span><span>MADE FOR YOU, ONE STEP AT A TIME</span></div><div class="process-heading"><h2>From your screen<br>to <em>your hands.</em></h2><p>No complicated checkout. We’ll sort the details together on WhatsApp, so your card is right before it goes to print.</p></div><div class="steps"><article><span class="step-no">01 / SAY HELLO</span><div class="step-icon">↗</div><h3>Start on WhatsApp</h3><p>Tap “Make my card” and tell us you’re interested. We’ll reply and guide you through the details.</p></article><article><span class="step-no">02 / MAKE IT YOURS</span><div class="step-icon">✳</div><h3>Share your profile</h3><p>Send your player name, UID and design preferences. Check and approve the artwork before we print.</p></article><article><span class="step-no">03 / ON ITS WAY</span><div class="step-icon">→</div><h3>Confirm & receive</h3><p>We confirm your total and delivery address. After approval, allow about 7–9 days for making and delivery.</p></article></div></section>
+
+    <section class="quote-section"><div class="quote-mark">“</div><blockquote>Your rank lives in the game.<br><em>Your card lives with you.</em></blockquote><div class="quote-rule"></div><p>A PERSONAL KEEPSAKE FOR PLAYERS & THEIR PEOPLE</p></section>
+
+    <section class="order-section section-pad" id="order"><div class="order-panel"><div class="order-text"><span class="eyebrow"><span class="eyebrow-line"></span> READY WHEN YOU ARE</span><h2>Let’s make<br><em>your card.</em></h2><p>Message us to start your custom order. We’ll confirm the design, delivery charge and estimated arrival before printing.</p><div class="order-detail"><span>01</span><span>Custom made after you order</span></div><div class="order-detail"><span>02</span><span data-offer-active>First card ₹249 + delivery (regular ₹499)</span><span data-offer-ended>₹499 + delivery</span></div><div class="order-detail"><span>03</span><span>Usually 7–9 days after artwork approval</span></div><a class="button button-primary order-button" data-offer-order href="https://wa.me/919359964003?text=Hi%21%20I%E2%80%99m%20interested%20in%20a%20custom%20player%20card.%20Please%20share%20the%20order%20details." target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp <span>↗</span></a><div class="order-phone">+91 93599 64003 <span>· We’ll reply as soon as we can</span></div></div><div class="order-visual"><img src="assets/card-front.jpeg" alt="Example of a finished personalised player card"><div class="visual-label"><span>YOUR PLAYER ID</span><b>MADE PHYSICAL. ✳</b></div><div class="corner corner-a"></div><div class="corner corner-b"></div></div></div></section>
+
+    <section class="faq-section section-pad" id="faq"><div class="section-label"><span>03 — GOOD TO KNOW</span><span>THE DETAILS, UP FRONT</span></div><div class="faq-grid"><div><h2>Before you<br><em>lock in.</em></h2><p class="faq-intro">A few quick answers. Need anything else? Ask us on WhatsApp.</p></div><div class="faq-list"><details><summary>How much does it cost? <span>+</span></summary><p>The regular price is ₹499 plus delivery. The ₹249 first-card offer is available while your five-minute countdown is active. Send your order message on WhatsApp before it ends to lock in that price; we’ll confirm delivery for your pincode.</p></details><details><summary>How does the five-minute offer work? <span>+</span></summary><p>The timer starts the first time this page opens in your browser and does not restart when you reload. Send your order enquiry on WhatsApp before it reaches zero; we will honour ₹249 for that enquiry while we confirm your design and delivery. One first-card offer per customer. After the timer ends, the regular price is ₹499 plus delivery.</p></details><details><summary>When will my card arrive? <span>+</span></summary><p>Allow about 7–9 days after artwork approval: around 3–4 days for printing and 4–5 days for delivery. Timing may vary by location or courier.</p></details><details><summary>Can I check the design first? <span>+</span></summary><p>Yes. We’ll share the artwork for your approval before printing. Please check the player name, UID and other details carefully.</p></details><details><summary>Can I cancel or return a custom order? <span>+</span></summary><p>Once printing begins, a custom order can’t be cancelled. We don’t accept returns for a change of mind. If your card arrives damaged, has a printing error, or differs from the approved artwork, message us with photos so we can review it.</p></details><details><summary>Is this an official game product? <span>+</span></summary><p>No. This is an independently made, fan-made custom keepsake. It is not official, sponsored or endorsed by Garena or the game publisher.</p></details><details><summary>How do I pay? <span>+</span></summary><p>We’ll confirm the order details, total including delivery, and payment method with you on WhatsApp before printing starts.</p></details></div></div></section>
+  </main>
+  <footer><a class="wordmark footer-mark" href="#top"><span class="mark">P<span>1</span></span><span>PLAYER<span class="wordmark-light"> ONE</span></span></a><span class="footer-note">A fan-made custom keepsake. Independently created and not affiliated with, sponsored by, or endorsed by Garena or the Free Fire game publisher.</span><a class="back-top" href="#top">BACK TO TOP ↑</a><div class="footer-bottom"><span>© <span id="year"></span> PLAYER ONE</span><span>MADE FOR THE LOVE OF THE GAME</span><a href="https://wa.me/919359964003" target="_blank" rel="noopener noreferrer">WHATSAPP ↗</a></div></footer>
+  <a class="mobile-order" data-offer-order href="https://wa.me/919359964003?text=Hi%21%20I%E2%80%99m%20interested%20in%20a%20custom%20player%20card.%20Please%20share%20the%20order%20details." target="_blank" rel="noopener noreferrer"><span>MAKE YOUR CARD</span><b><span data-offer-active>₹249 + delivery</span><span data-offer-ended hidden>₹499 + delivery</span> ↗</b></a>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
+
+
+
